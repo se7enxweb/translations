@@ -85,6 +85,6 @@
         "allow-plugins": false
     },
     "replace": {
-        "ibexa/translations": "*"
+        "ibexa/translations": "^6.0"
     }
 }
