@@ -1,5 +1,5 @@
 {
-    "name": "ibexa/translations",
+    "name": "se7enxweb/translations",
     "description": "UI Translations tools for Ibexa DXP",
     "license": "(GPL-2.0-only or proprietary)",
     "type": "ibexa-bundle",
@@ -9,7 +9,7 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "require": {
-        "php": ">=8.5",
+        "php": ">=8.4",
         "ext-json": "*",
         "doctrine/annotations": "^2.0",
         "ibexa/core": "~6.0.x-dev",
@@ -83,5 +83,8 @@
     "config": {
         "sort-packages": true,
         "allow-plugins": false
+    },
+    "replace": {
+        "ibexa/translations": "*"
     }
 }
